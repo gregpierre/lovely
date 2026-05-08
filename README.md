@@ -1,4 +1,4 @@
-# lovely
+# lovely.dev
 
 minimal SOC analyst portfolio built with React + Vite.
 
@@ -50,7 +50,7 @@ npm run build
 
 ## live site
 
-coming soon
+coming soon // stay lovely
 
 ---
 
