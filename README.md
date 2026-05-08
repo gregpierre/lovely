@@ -1,4 +1,4 @@
-# lovely.dev
+# triages.dev
 
 minimal SOC analyst portfolio built with React + Vite.
 
@@ -10,7 +10,7 @@ focused on:
 * GRC and IoT security
 * clean terminal-inspired UI design
 
-the goal of this project was to create a portfolio that feels more like an analyst workspace than a traditional developer landing page.
+the goal of this project was to build a portfolio that feels closer to an analyst workspace than a traditional developer landing page.
 
 ## stack
 
@@ -34,6 +34,7 @@ the goal of this project was to create a portfolio that feels more like an analy
 * responsive layout
 * custom loading sequence
 * recruiter-focused project presentation
+* live deployment via Vercel
 
 ## local setup
 
@@ -50,7 +51,9 @@ npm run build
 
 ## live site
 
-coming soon // stay lovely
+https://triages.dev
+
+stay lovely.
 
 ---
 
