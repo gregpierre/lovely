@@ -1,48 +1,57 @@
-# Greg SOC Portfolio
+# lovely
 
-Personal cybersecurity portfolio built as a Security Operations Center dashboard.
+minimal SOC analyst portfolio built with React + Vite.
 
-## Local Development
+focused on:
+
+* SOC Tier 1 preparation
+* incident response workflows
+* SIEM-oriented thinking
+* GRC and IoT security
+* clean terminal-inspired UI design
+
+the goal of this project was to create a portfolio that feels more like an analyst workspace than a traditional developer landing page.
+
+## stack
+
+* React
+* Vite
+* TailwindCSS
+* JavaScript
+
+## sections
+
+* analyst dossier
+* threat intel
+* case files
+* secure channel
+
+## features
+
+* terminal-inspired interface
+* SOC-themed UI/UX
+* interactive command terminal
+* responsive layout
+* custom loading sequence
+* recruiter-focused project presentation
+
+## local setup
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Production Build
+## production build
 
 ```bash
 npm run build
-npm run preview
 ```
 
-## Deploy
+## live site
 
-### Vercel
+coming soon
 
-1. Push this folder to GitHub.
-2. Import the repository in Vercel.
-3. Use the default Vite settings:
-   - Build command: `npm run build`
-   - Output directory: `dist`
+---
 
-### GitHub Pages
-
-1. Install the Pages helper:
-
-```bash
-npm install -D gh-pages
-```
-
-2. Add these scripts to `package.json`:
-
-```json
-"predeploy": "npm run build",
-"deploy": "gh-pages -d dist"
-```
-
-3. Run:
-
-```bash
-npm run deploy
-```
+built and maintained by Greg Pierre.
