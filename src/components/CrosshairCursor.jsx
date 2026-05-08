@@ -13,35 +13,32 @@ export default function CrosshairCursor() {
     let currentX = targetX;
     let currentY = targetY;
     let frame = 0;
+    let lastActive = false;
     const interactiveSelector = 'a, button, input, textarea, select, [role="button"], [tabindex]:not([tabindex="-1"])';
 
     function update(event) {
       targetX = event.clientX;
       targetY = event.clientY;
       cursor.classList.remove('crosshair-cursor-hidden');
-      const active = event.target.closest?.(interactiveSelector);
-      cursor.classList.toggle('crosshair-cursor-active', Boolean(active));
-    }
-
-    function show(event) {
-      cursor.classList.remove('crosshair-cursor-hidden');
-      update(event);
+      const active = Boolean(event.target instanceof Element && event.target.closest(interactiveSelector));
+      if (active !== lastActive) {
+        lastActive = active;
+        cursor.classList.toggle('crosshair-cursor-active', active);
+      }
     }
 
     function render() {
-      currentX += (targetX - currentX) * 0.32;
-      currentY += (targetY - currentY) * 0.32;
+      currentX += (targetX - currentX) * 0.48;
+      currentY += (targetY - currentY) * 0.48;
       cursor.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) translate(-50%, -50%)`;
       frame = window.requestAnimationFrame(render);
     }
 
     window.addEventListener('pointermove', update, { passive: true });
-    window.addEventListener('pointerover', show, { passive: true });
     frame = window.requestAnimationFrame(render);
 
     return () => {
       window.removeEventListener('pointermove', update);
-      window.removeEventListener('pointerover', show);
       window.cancelAnimationFrame(frame);
     };
   }, []);

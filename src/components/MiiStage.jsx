@@ -67,7 +67,7 @@ function MonitorScreen({ position, rotation = [0, 0, 0], lines }) {
       </mesh>
       <mesh position={[0, 0, 0.045]}>
         <boxGeometry args={[1.27, 0.72, 0.012]} />
-        <meshBasicMaterial color="#06130a" />
+        <meshBasicMaterial color="#07100d" />
       </mesh>
       <mesh position={[0, 0.31, 0.092]}>
         <boxGeometry args={[1.18, 0.055, 0.004]} />
@@ -132,11 +132,11 @@ function StaticCoffeeStation() {
       </mesh>
       <mesh castShadow>
         <cylinderGeometry args={[0.1, 0.095, 0.2, 28]} />
-        <meshStandardMaterial color="#f4f0e8" roughness={0.42} />
+        <meshStandardMaterial color="#bac5bc" roughness={0.46} />
       </mesh>
       <mesh position={[0.12, 0.01, 0]} rotation={[0, Math.PI / 2, 0]}>
         <torusGeometry args={[0.058, 0.012, 8, 18]} />
-        <meshStandardMaterial color="#f4f0e8" roughness={0.42} />
+        <meshStandardMaterial color="#bac5bc" roughness={0.46} />
       </mesh>
       <mesh position={[0, 0.105, 0]}>
         <cylinderGeometry args={[0.082, 0.082, 0.01, 28]} />
@@ -378,8 +378,8 @@ function AmbientParticles() {
     () =>
       Array.from({ length: 28 }).map((_, index) => ({
         x: -2.2 + (index % 7) * 0.72,
-        y: -0.12 + (index % 4) * 0.32,
-        z: -1.08 + Math.floor(index / 7) * 0.36,
+        y: -0.22 + (index % 4) * 0.22,
+        z: -1.08 + Math.floor(index / 7) * 0.34,
         scale: 0.008 + (index % 3) * 0.004
       })),
     []
@@ -599,7 +599,7 @@ function EnvironmentDetails() {
     <group>
       <mesh position={[0, 0.25, -1.35]} receiveShadow>
         <boxGeometry args={[5.6, 2.2, 0.05]} />
-        <meshStandardMaterial color="#05080b" roughness={0.9} />
+        <meshStandardMaterial color="#090d13" roughness={0.92} />
       </mesh>
       {[-2.2, -1.1, 0, 1.1, 2.2].map((x) => (
         <mesh key={x} position={[x, 0.25, -1.315]}>
@@ -821,11 +821,11 @@ function AnalystFromBehind({ action }) {
       <group ref={torso} position={[0, 0.08, 0]} rotation={[0, 0, 0]}>
         <mesh position={[0, 0.18, 0.02]} scale={[0.9, 0.32, 0.5]} castShadow>
           <sphereGeometry args={[0.38, 28, 18]} />
-          <meshStandardMaterial color="#f4f2eb" roughness={0.66} />
+          <meshStandardMaterial color="#aebbad" roughness={0.68} />
         </mesh>
         <mesh position={[0, -0.12, 0.02]} scale={[0.82, 0.98, 0.72]} castShadow>
           <capsuleGeometry args={[0.31, 0.46, 18, 32]} />
-          <meshStandardMaterial color="#f4f2eb" roughness={0.66} />
+          <meshStandardMaterial color="#aebbad" roughness={0.68} />
         </mesh>
         <mesh position={[0, -0.5, 0.03]} scale={[0.82, 0.56, 0.68]} castShadow>
           <sphereGeometry args={[0.29, 32, 32]} />
@@ -834,24 +834,24 @@ function AnalystFromBehind({ action }) {
         {[-0.13, 0.13].map((x) => (
           <mesh key={x} position={[x, 0.04, 0.33]} rotation={[0.04, 0, 0]} castShadow>
             <boxGeometry args={[0.018, 0.42, 0.012]} />
-            <meshStandardMaterial color="#dde8e3" roughness={0.7} />
+            <meshStandardMaterial color="#728971" roughness={0.72} />
           </mesh>
         ))}
         <mesh position={[0, 0.29, 0.31]} rotation={[0.12, 0, 0]}>
           <torusGeometry args={[0.22, 0.012, 8, 24, Math.PI]} />
-          <meshStandardMaterial color="#dde8e3" roughness={0.68} />
+          <meshStandardMaterial color="#728971" roughness={0.72} />
         </mesh>
       </group>
 
       <group position={[-0.34, 0.16, 0.02]} ref={leftArm}>
         <mesh position={[0, -0.28, 0]} castShadow>
           <capsuleGeometry args={[0.058, 0.62, 12, 18]} />
-          <meshStandardMaterial color="#f4f2eb" roughness={0.66} />
+          <meshStandardMaterial color="#aebbad" roughness={0.68} />
         </mesh>
         <group ref={leftHand} position={[0, -0.76, -0.42]}>
           <mesh castShadow>
             <sphereGeometry args={[0.096, 20, 20]} />
-            <meshStandardMaterial color="#ead0b7" roughness={0.5} />
+            <meshStandardMaterial color="#caa68d" roughness={0.54} />
           </mesh>
         </group>
       </group>
@@ -859,12 +859,12 @@ function AnalystFromBehind({ action }) {
       <group position={[0.34, 0.16, 0.02]} ref={rightArm}>
         <mesh position={[0, -0.28, 0]} castShadow>
           <capsuleGeometry args={[0.058, 0.62, 12, 18]} />
-          <meshStandardMaterial color="#f4f2eb" roughness={0.66} />
+          <meshStandardMaterial color="#aebbad" roughness={0.68} />
         </mesh>
         <group ref={rightHand} position={[0, -0.76, -0.42]}>
           <mesh castShadow>
             <sphereGeometry args={[0.096, 20, 20]} />
-            <meshStandardMaterial color="#ead0b7" roughness={0.5} />
+            <meshStandardMaterial color="#caa68d" roughness={0.54} />
           </mesh>
         </group>
       </group>
@@ -872,19 +872,19 @@ function AnalystFromBehind({ action }) {
       <group ref={head} position={[0, 0.64, 0.13]} rotation={[-0.25, 0, 0]}>
         <mesh position={[0, -0.31, -0.01]} castShadow>
           <cylinderGeometry args={[0.12, 0.14, 0.22, 24]} />
-          <meshStandardMaterial color="#ead0b7" roughness={0.58} />
+          <meshStandardMaterial color="#caa68d" roughness={0.6} />
         </mesh>
         <mesh castShadow>
           <sphereGeometry args={[0.45, 56, 56]} />
-          <meshStandardMaterial color="#ead0b7" roughness={0.58} />
+          <meshStandardMaterial color="#caa68d" roughness={0.6} />
         </mesh>
         <mesh position={[-0.405, -0.035, 0.02]} scale={[0.56, 0.8, 0.42]} castShadow>
           <sphereGeometry args={[0.078, 18, 12]} />
-          <meshStandardMaterial color="#e0bea2" roughness={0.58} />
+          <meshStandardMaterial color="#b98f77" roughness={0.62} />
         </mesh>
         <mesh position={[0.405, -0.035, 0.02]} scale={[0.56, 0.8, 0.42]} castShadow>
           <sphereGeometry args={[0.078, 18, 12]} />
-          <meshStandardMaterial color="#e0bea2" roughness={0.58} />
+          <meshStandardMaterial color="#b98f77" roughness={0.62} />
         </mesh>
       </group>
     </group>
@@ -895,11 +895,13 @@ function MiiStage({ action = 'active' }) {
   return (
     <div className="h-full min-h-[220px] w-full">
       <Canvas shadows camera={{ position: [0, 1.35, 3.85], fov: 39 }}>
-        <ambientLight intensity={0.16} />
-        <pointLight position={[-0.82, 0.72, -0.62]} color="#8fbf7f" intensity={2.6} distance={4.2} castShadow />
-        <pointLight position={[0.82, 0.72, -0.62]} color="#8fbf7f" intensity={2.6} distance={4.2} castShadow />
-        <pointLight position={[0, 0.64, -0.76]} color="#8fbf7f" intensity={1.35} distance={3.1} />
-        <pointLight position={[0, 0.1, 1.9]} color="#0b2011" intensity={0.55} distance={3.8} />
+        <color attach="background" args={['#090d13']} />
+        <fog attach="fog" args={['#090d13', 2.4, 5.9]} />
+        <ambientLight intensity={0.2} />
+        <pointLight position={[-0.82, 0.72, -0.62]} color="#7f9fce" intensity={2.15} distance={4.2} castShadow />
+        <pointLight position={[0.82, 0.72, -0.62]} color="#8fbf7f" intensity={2.15} distance={4.2} castShadow />
+        <pointLight position={[0, 0.64, -0.76]} color="#8fbf7f" intensity={1.1} distance={3.1} />
+        <pointLight position={[0, 0.18, 1.95]} color="#7f9fce" intensity={0.38} distance={3.8} />
         <group position={[0, 0.18, 0]} scale={[0.8, 0.94, 0.94]}>
           <EnvironmentDetails />
           <AnalystFromBehind action={action} />
@@ -907,7 +909,7 @@ function MiiStage({ action = 'active' }) {
         </group>
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -1.9, 0]} receiveShadow>
           <planeGeometry args={[8, 5]} />
-          <meshStandardMaterial color="#05080b" roughness={0.86} />
+          <meshStandardMaterial color="#090d13" roughness={0.9} />
         </mesh>
       </Canvas>
     </div>

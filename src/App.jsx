@@ -93,8 +93,8 @@ export default function App() {
       if (distance / elapsed > 1.6 && Date.now() - lastMotionAction.current > 500) {
         lastMotionAction.current = Date.now();
         setTemporaryMiiAction('fast', 900);
-      } else {
-        setMiiAction((current) => (current === 'idle' ? 'active' : current));
+      } else if (miiActionRef.current === 'idle') {
+        setMiiAction('active');
       }
     }
 

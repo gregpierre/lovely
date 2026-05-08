@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const bootLines = [
-  '[boot@lovely ~]$ startup',
+  '[boot@triage ~]$ startup',
   '> initializing analyst workspace...',
   '> loading telemetry feeds...',
   '> syncing SIEM channels...',

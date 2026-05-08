@@ -47,7 +47,7 @@ export default function Sidebar({ activeSection, onNavigate, miiAction, threatLe
   return (
     <aside className="soc-sidebar">
       <div className="border-b border-soc-green/20 p-5">
-        <div className="text-xl font-bold tracking-[0.12em] text-soc-green">[sys] lovely.dev</div>
+        <div className="text-xl font-bold tracking-[0.12em] text-soc-green">[sys] triages.dev</div>
         <SidebarClock />
         <div className={`threat-level threat-level-${threatLevel.toLowerCase()}`}>
           THREAT LEVEL: {threatLevel}
